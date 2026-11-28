@@ -36,6 +36,18 @@
         "group": "AIChE 2026"
     },
     {
+        "src": "./gallery/AIChE%202026%20-%2010%20Group%20photo.jpeg",
+        "group": "AIChE 2026"
+    },
+    {
+        "src": "./gallery/AIChE%202026%20-%2011%20Annual%20meeting.jpeg",
+        "group": "AIChE 2026"
+    },
+    {
+        "src": "./gallery/AIChE%202026%20-%2012%20Oral%20presentation.jpeg",
+        "group": "AIChE 2026"
+    },
+    {
         "src": "./gallery/AVS%202026%20-%20Arham%20and%20Hamid.jpeg",
         "group": "AVS 2026 - Arham and Hamid"
     },
